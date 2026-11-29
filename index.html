@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сидоров Сергей — сайты под ключ | личный бренд</title>
+  <meta name="description" content="Сайт-визитка Сидорова Сергея: делаю простые и аккуратные сайты для небольших проектов. Обо мне, работы и контакты.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Перейти к содержимому</a>
+
+  <!-- Шапка и меню -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="На главную">
+        <svg class="logo__mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="#2f6df6"/>
+          <path d="M30.5 17.5c-2-1.6-4.3-2.3-6.8-2.3-3.6 0-6 1.8-6 4.6 0 2.7 2.1 3.9 6.4 4.9 5.2 1.2 7.4 3.1 7.4 6.6 0 4-3.4 6.9-8.4 6.9-3.3 0-6.2-1.1-8.6-3.1"
+                fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">Сидоров<small>веб-вёрстка</small></span>
+      </a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <!-- Навигационное меню: 4 раздела, плавная прокрутка по якорям -->
+      <nav class="nav" id="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#home">Главная</a></li>
+          <li><a class="nav__link" href="#about">Обо мне</a></li>
+          <li><a class="nav__link" href="#works">Работы</a></li>
+          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Главный экран -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__hello">Привет, меня зовут</p>
+          <h1 class="hero__title">Сидоров Сергей</h1>
+          <p class="hero__subtitle">
+            Я студент 1 курса ГУАП. Делаю простые и аккуратные сайты для небольших
+            проектов: визитки, лендинги, страницы-портфолио. Пишу код сам, без
+            конструкторов, поэтому сайт получается лёгким и быстрым.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#works">Смотреть работы</a>
+            <a class="btn btn--ghost" href="#contacts">Написать мне</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>1 курс</strong><span>ГУАП, кафедра 31</span></li>
+            <li><strong>3611кв</strong><span>учебная группа</span></li>
+            <li><strong>Санкт-Петербург</strong><span>работаю удалённо</span></li>
+          </ul>
+        </div>
+
+        <!-- Адаптивная векторная графика: масштабируется без потери качества -->
+        <div class="hero__picture">
+          <svg class="hero__svg" viewBox="0 0 420 420" role="img" aria-label="Иллюстрация: окно браузера со схемой страницы">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2f6df6"/>
+                <stop offset="1" stop-color="#7aa7ff"/>
+              </linearGradient>
+            </defs>
+            <circle cx="210" cy="210" r="196" fill="#e8eefc"/>
+            <circle cx="210" cy="210" r="150" fill="#dbe6fd"/>
+            <g>
+              <rect x="72" y="96" width="276" height="200" rx="16" fill="#ffffff"/>
+              <rect x="72" y="96" width="276" height="34" rx="16" fill="#101828"/>
+              <rect x="72" y="118" width="276" height="12" fill="#101828"/>
+              <circle cx="92" cy="113" r="4" fill="#ff6b6b"/>
+              <circle cx="106" cy="113" r="4" fill="#ffc15e"/>
+              <circle cx="120" cy="113" r="4" fill="#4ecb71"/>
+              <rect x="92" y="148" width="120" height="14" rx="7" fill="#101828"/>
+              <rect x="92" y="172" width="168" height="8" rx="4" fill="#c9d3e3"/>
+              <rect x="92" y="188" width="140" height="8" rx="4" fill="#c9d3e3"/>
+              <rect x="92" y="214" width="64" height="22" rx="11" fill="url(#g1)"/>
+              <rect x="236" y="148" width="92" height="88" rx="12" fill="#2f6df6" opacity="0.12"/>
+              <path d="M262 214l14-18 12 12 10-14 8 20z" fill="#2f6df6" opacity="0.55"/>
+              <rect x="92" y="254" width="56" height="24" rx="8" fill="#eef2f9"/>
+              <rect x="156" y="254" width="56" height="24" rx="8" fill="#eef2f9"/>
+              <rect x="220" y="254" width="56" height="24" rx="8" fill="#eef2f9"/>
+            </g>
+            <circle cx="330" cy="300" r="34" fill="#ffffff"/>
+            <path d="M318 300l8 8 16-18" fill="none" stroke="#2f6df6" stroke-width="6"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Обо мне -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section__label">Обо мне</p>
+        <h2 class="section__title">Коротко о том, что я умею</h2>
+
+        <div class="about">
+          <div class="about__text">
+            <p>
+              Мне 21 год, я учусь на первом курсе ГУАП на кафедре 31
+              «Управление в технических системах». Сайтами начал заниматься
+              ещё в школе: сначала собирал страницы на конструкторах, потом
+              перешёл на обычный HTML и CSS.
+            </p>
+            <p>
+              Мне нравится, когда сайт понятный: посетитель за пару секунд
+              понимает, куда попал и что ему делать дальше. Поэтому я не
+              люблю тяжёлые шаблоны и лишние блоки. Делаю страницу с нуля,
+              проверяю её на телефоне и отдаю заказчику готовый набор файлов.
+            </p>
+            <ol class="about__steps">
+              <li>Обсуждаем задачу и то, что должно быть на сайте.</li>
+              <li>Собираю макет и показываю, как будет выглядеть страница.</li>
+              <li>Верстаю сайт и проверяю его на компьютере и на телефоне.</li>
+              <li>Выкладываю сайт на хостинг и передаю доступы.</li>
+            </ol>
+          </div>
+
+          <ul class="skills">
+            <li><span>HTML5</span><b>Основной инструмент</b></li>
+            <li><span>CSS3, Grid и Flexbox</span><b>Адаптивная вёрстка</b></li>
+            <li><span>JavaScript</span><b>Меню, формы, анимации</b></li>
+            <li><span>Figma</span><b>Макет и прототип</b></li>
+            <li><span>Git</span><b>Хранение версий кода</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Галерея работ -->
+    <section class="section section--tint" id="works">
+      <div class="container">
+        <p class="section__label">Работы</p>
+        <h2 class="section__title">Мои учебные и личные проекты</h2>
+        <p class="section__text">
+          Четыре работы, которые я сделал сам. Нажмите на картинку, чтобы
+          посмотреть её крупнее.
+        </p>
+
+        <div class="gallery">
+          <figure class="card">
+            <button class="card__button" type="button" data-full="images/work-board.png"
+                    data-title="Доска идей для личного кабинета ГУАП (ЛР № 6)">
+              <img src="images/work-board.png" alt="Доска со стикерами и схемами для личного кабинета ГУАП" loading="lazy" width="640" height="400">
+            </button>
+            <figcaption class="card__caption">
+              <b>Доска идей</b>
+              <span>ЛР № 6: макет личного кабинета студента ГУАП</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <button class="card__button" type="button" data-full="images/work-chart.png"
+                    data-title="График функции по лабораторной работе">
+              <img src="images/work-chart.png" alt="График функции с отмеченными корнями" loading="lazy" width="640" height="400">
+            </button>
+            <figcaption class="card__caption">
+              <b>График функции</b>
+              <span>Кубическая функция и её корни, построено в Python</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <button class="card__button" type="button" data-full="images/work-structure.png"
+                    data-title="Структура сайта-визитки">
+              <img src="images/work-structure.png" alt="Схема структуры сайта: шапка, четыре раздела и подвал" loading="lazy" width="640" height="400">
+            </button>
+            <figcaption class="card__caption">
+              <b>Структура сайта</b>
+              <span>Схема разделов и связей между ними</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <button class="card__button" type="button" data-full="images/work-scheme.png"
+                    data-title="Блок-схема алгоритма">
+              <img src="images/work-scheme.png" alt="Блок-схема проверки формы с ветвлениями" loading="lazy" width="640" height="400">
+            </button>
+            <figcaption class="card__caption">
+              <b>Блок-схема проверки формы</b>
+              <span>Алгоритм проверки данных в форме обратной связи</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Контакты и форма -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <p class="section__label">Контакты</p>
+        <h2 class="section__title">Напишите мне</h2>
+
+        <div class="contacts">
+          <div class="contacts__info">
+            <p class="section__text">
+              Отвечаю в течение дня. Расскажите, какой сайт нужен и когда,
+              я скажу сроки и цену.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="contact-list__icon">
+                  <path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.4 0 .8-.2 1.1l-2.2 2z"/>
+                </svg>
+                <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="contact-list__icon">
+                  <path d="M3 6.5A2.5 2.5 0 015.5 4h13A2.5 2.5 0 0121 6.5v11A2.5 2.5 0 0118.5 20h-13A2.5 2.5 0 013 17.5v-11zm2.1-.5l6.9 5.2L18.9 6H5.1zM19 7.8l-6.4 4.8a1 1 0 01-1.2 0L5 7.8v9.7c0 .3.2.5.5.5h13c.3 0 .5-.2.5-.5V7.8z"/>
+                </svg>
+                <a href="mailto:sidorov.sergey@mail.ru">sidorov.sergey@mail.ru</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="contact-list__icon">
+                  <path d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/>
+                </svg>
+                <span>Санкт-Петербург, работаю удалённо</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Форма обратной связи: имя, email, сообщение -->
+          <form class="form" id="feedback" novalidate>
+            <div class="form__field">
+              <label for="name">Как вас зовут</label>
+              <input id="name" name="name" type="text" placeholder="Иван" autocomplete="name" required>
+              <p class="form__error" data-error-for="name"></p>
+            </div>
+
+            <div class="form__field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="ivan@mail.ru" autocomplete="email" required>
+              <p class="form__error" data-error-for="email"></p>
+            </div>
+
+            <div class="form__field">
+              <label for="message">Сообщение</label>
+              <textarea id="message" name="message" rows="4" placeholder="Здравствуйте! Нужен сайт-визитка..." required></textarea>
+              <p class="form__error" data-error-for="message"></p>
+            </div>
+
+            <button class="btn btn--primary form__submit" type="submit">Отправить</button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year">2026</span> Сидоров Сергей. Все права защищены.</p>
+
+      <ul class="socials">
+        <li>
+          <a href="https://vk.com/" target="_blank" rel="noopener" aria-label="Моя страница ВКонтакте">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.8 17.4c-5.4 0-8.6-3.8-8.7-10.1h2.7c.1 4.7 2.2 6.7 3.9 7.1V7.3h2.6v4.1c1.6-.2 3.3-2 3.9-4.1h2.5a7.8 7.8 0 01-3.6 5.1 8.1 8.1 0 013.9 5.1h-2.8c-.5-1.9-2.1-3.4-3.9-3.6v3.5h-.5z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21.6 4.3L2.9 11.5c-.9.4-.9 1.3-.2 1.5l4.6 1.4 1.8 5.4c.2.6.6.7 1.1.3l2.6-2 4.7 3.5c.6.4 1.1.2 1.3-.6l3-14.1c.2-.9-.4-1.4-1.2-1.1zM8.4 14.2l9-5.6c.4-.3.8 0 .5.3l-7.4 6.7-.3 3-1.8-4.4z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/sidr28km" target="_blank" rel="noopener" aria-label="Мой профиль на GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.8-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0012 2z"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="footer__note">Сделал сам: HTML, CSS и JavaScript. Без конструкторов.</p>
+    </div>
+  </footer>
+
+  <!-- Окно просмотра картинки из галереи -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" type="button" aria-label="Закрыть">&times;</button>
+    <img class="lightbox__img" src="" alt="">
+    <p class="lightbox__title"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
